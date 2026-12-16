@@ -2,7 +2,7 @@
 
 A leak-free ML pipeline and FastAPI scoring service that predicts 5-minute BTC binary market outcomes on Polymarket using strictly pre-resolution data (`t <= 180s`), benchmarks probability calibration against live crowd odds, and evaluates spread-adjusted paper-trading returns.
 
-[diagnostics.png]
+![diagnostics.png](./diagnostics.png)
 
 ## Key Results (Chronological 20% Test Set — 2,756 Markets)
 
